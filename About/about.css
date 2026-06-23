@@ -1,0 +1,254 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+body{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Welcome Text */
+
+#welcome{
+    margin-left: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT',
+    Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 32px;
+    color: rgb(48, 90, 6);
+    white-space: nowrap;
+}
+
+/* Nav Container */
+
+#navid{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #dcdcdc;
+}
+
+/* Nav Items */
+
+#navid li{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item{
+    padding-left: 80px;
+}
+
+/* Nav Links */
+
+#navid .nav-link{
+    position: relative;
+    color: #111;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 22px 15px;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+
+#navid .nav-link:hover{
+    color: #d97757;
+}
+
+#navid .nav-link::before{
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: #d97757;
+    transition: 0.3s ease;
+}
+
+#navid .nav-link:hover::before{
+    width: 100%;
+}
+
+/* Active Link */
+
+#navid .nav-link.active{
+    color: black;
+}
+
+#navid .nav-link.active::before{
+    width: 100%;
+    background: black;
+}
+
+/* Login Section */
+
+#login{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+#login li{
+    padding-right: 10px;
+}
+
+#login .nav-link{
+    color: #111;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s ease;
+}
+
+#login .nav-link:hover{
+    color: #d97757;
+}
+
+#login i{
+    font-size: 18px;
+}
+
+/* ==========================
+   ABOUT PAGE WRAPPER
+========================== */
+
+.about-page-container{
+    margin-top: 170px;
+}
+
+/* ==========================
+   HERO BOX
+========================== */
+
+.about-hero{
+    width: 55%;
+    margin: auto;
+}
+
+.about-inner-box{
+    border: 2px solid #333;
+}
+
+.about-top{
+    text-align: center;
+    padding: 35px;
+    border-bottom: 2px solid #333;
+}
+
+.about-top h1{
+    margin: 0;
+    font-size: 72px;
+    font-weight: bold;
+}
+
+.about-top span{
+    font-style: italic;
+    font-size: 48px;
+}
+
+.about-bottom{
+    text-align: center;
+    padding: 18px;
+    font-size: 22px;
+}
+
+/* ==========================
+   ABOUT TITLE
+========================== */
+
+.about-heading{
+    margin: 40px;
+    text-align: center;
+    letter-spacing: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* ==========================
+   ABOUT CONTENT
+========================== */
+
+.abt-content{
+    width: 48%;
+    margin: auto;
+}
+
+.abt-content img{
+    width: 100%;
+    display: block;
+}
+
+.abt-content p{
+    margin-top: 25px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #222;
+}
+
+/* ==========================
+   SHOP BUTTONS
+========================== */
+
+.shop-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.shop-btn{
+    width: 220px;
+    height: 48px;
+
+    border: 2px solid #111;
+    background: white;
+
+    color: black;
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.shop-btn:hover{
+    background: black;
+    color: white;
+}
+
+
+.text-last{
+    margin-top: 60px;
+    font-size: 15px;
+    color:  #919090;
+    text-align: center;
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cheeses</title>
+    <link rel="stylesheet" href="./provisions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-sm bg-white m-3">
+
+        <span id="welcome">Welcome,<span id="userName">Guest</span>! </span>
+
+        <div class="container-fluid ">
+            <ul class="navbar-nav border-top " id="navid">
+                <li class="nav-item  ">
+                    <a class="nav-link" href="/index.html">Home</a>
+                </li>
+                <li class="nav-item  ">
+                    <a class="nav-link" href="../About/about-page.html">About</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link" href="../Cheeses/cheeses-page.html">Cheeses</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../meats/meats-page.html">Meats</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link active" href="../Provisions/provisions-page.html">Provisions</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link" href="../Find us/findus.html">Find us</a>
+                </li>
+
+
+            </ul>
+            <ul id="login">
+                <li class="nav-item">
+                    <a class="nav-link" href="../signup.html"><i class="fa-solid fa-circle-user"></i>Log in</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="shop">
+
+        <div class="title-box">
+            <h1>GOOD TO EAT</h1>
+        </div>
+
+        <h3 class="shop-title">- SHOP WITH US -</h3>
+        <br>
+        <h4 style="color:rgb(182, 124, 124)">Provisions</h4>
+
+        <p class="text">I'm a paragraph. Click here to add your own text and edit me. I’m a great place for you to tell
+            a story <br> and let your users know a little more about you
+
+        </p>
+
+        <div class="products">
+
+            <div class="card">
+
+                <div class="img-box">
+                    <img src="../Images/prov1.png">
+                    <button class="quick-btn">Quick View</button>
+                </div>
+
+                <h4>I'm a Product</h4>
+                <p>$22.99</p>
+
+                <div class="qty">
+                    <button onclick="minus(0)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="plus(0)">+</button>
+                </div>
+
+                <button class="cart-btn" onclick="addCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <div class="img-box">
+                    <img src="../Images/prov2.png">
+                    <button class="quick-btn">Quick View</button>
+                </div>
+
+                <h4>SMOKED BACON</h4>
+                <p>$12.99</p>
+
+                <div class="qty">
+                    <button onclick="minus(1)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="plus(1)">+</button>
+                </div>
+
+                <button class="cart-btn" onclick="addCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <div class="img-box">
+                    <img src="../Images/prov3.png">
+                    <button class="quick-btn">Quick View</button>
+                </div>
+
+                <h4>I'm a Product</h4>
+                <p>$8.99</p>
+
+                <div class="qty">
+                    <button onclick="minus(2)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="plus(2)">+</button>
+                </div>
+
+                <button class="cart-btn" onclick="addCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <div class="img-box">
+                    <img src="../Images/prov4.png">
+                    <button class="quick-btn">Quick View</button>
+                </div>
+
+                <h4>I'm a Product</h4>
+                 
+                <p><del>$8.99</del> $12.99</p>
+
+                <div class="qty">
+                    <button onclick="minus(3)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="plus(3)">+</button>
+                </div>
+
+                <button class="cart-btn" onclick="addCart()">
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div class="cart-panel" id="cartPanel">
+
+        <div class="cart-head">
+            <h2>Cart
+                
+            </h2>
+            <i class="fa-solid fa-xmark" onclick="closeCart()"></i>
+        </div>
+
+        <div class="cart-content">
+            Product Added Successfully
+        </div>
+
+         
+    </div>
+
+
+    <script>
+
+        let counts = document.querySelectorAll(".count");
+
+        function plus(i) {
+            counts[i].innerText =
+                Number(counts[i].innerText) + 1;
+        }
+
+        function minus(i) {
+
+            if (Number(counts[i].innerText) > 1) {
+                counts[i].innerText =
+                    Number(counts[i].innerText) - 1;
+            }
+
+        }
+
+        function addCart() {
+            document.getElementById("cartPanel")
+                .classList.add("show");
+        }
+
+        function closeCart() {
+            document.getElementById("cartPanel")
+                .classList.remove("show");
+        }
+
+    </script>
+
+    <p class="text-last">© 2035 by GOOD TO EAT. Powered and secured by Wix</p>
+
+
+
+</body>
+
+</html>
